@@ -1,4 +1,4 @@
-<h1 align="center">Hola 👋, Soy Arturo Sandoval A</h1>
+<h1 align="center">Hola Soy Arturo Sandoval A 👍</h1>
 <h3 align="center">Apasionado en Programación y Desarrollador Web</h3>
 
 <h3 align="left">Connect with me:</h3>
